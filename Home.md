@@ -5,7 +5,7 @@ Acali é um projeto desenvolvido para oferecer a pesquisadores e gestores de gru
 Saiba mais:
 
 1. [Descrição](https://github.com/deborannies/acali/wiki/1.-Descri%C3%A7%C3%A3o-do-Projeto)
-2. [Diagramas de Atividades]()
+2. [Diagramas de Atividades](https://github.com/deborannies/acali/wiki/2.-Diagramas-de-Atividades)
 3. [Modelo do Bando de Dados]()
 4. [Autenticação e Área Restrita]()
 5. [CRUD]()
