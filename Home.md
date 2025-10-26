@@ -8,7 +8,7 @@ Saiba mais:
 2. [Diagramas de Atividades](https://github.com/deborannies/acali/wiki/2.-Diagramas-de-Atividades)
 3. [Modelo do Banco de Dados](https://github.com/deborannies/acali/wiki/3.-Modelo-de-Banco-de-Dados)
 4. [Autenticação e Área Restrita](https://github.com/deborannies/acali/wiki/4.-Autentica%C3%A7%C3%A3o-e-%C3%81rea-Restrita)
-5. [CRUD]()
+5. [CRUD](https://github.com/deborannies/acali/wiki/5.-CRUD)
 6. [Relação 1xN e Relação NxN]()
 7. [Upload de Imagem]()
 8. [Requisição Ajax]()
