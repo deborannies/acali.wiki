@@ -9,7 +9,7 @@ Saiba mais:
 3. [Modelo do Banco de Dados](https://github.com/deborannies/acali/wiki/3.-Modelo-de-Banco-de-Dados)
 4. [Autenticação e Área Restrita](https://github.com/deborannies/acali/wiki/4.-Autentica%C3%A7%C3%A3o-e-%C3%81rea-Restrita)
 5. [CRUD](https://github.com/deborannies/acali/wiki/5.-CRUD)
-6. [Upload de Imagem (Relação 1xN)]()
+6. [Upload de Imagem (Relação 1xN)](https://github.com/deborannies/acali/wiki/6.-Upload-de-Imagem-(Rela%C3%A7%C3%A3o-1xN))
 7. [Relação NxN]()
 8. [Requisição Ajax]()
 9. [Mantenedores](https://github.com/deborannies/acali/wiki/10.-Mantenedores)
